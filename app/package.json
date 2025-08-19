@@ -1,0 +1,20 @@
+{
+  "name": "devops-nodejs-e2e",
+  "version": "1.0.0",
+  "description": "Sample Node.js app for DevOps CI/CD demo (GitHub\u2192Jenkins\u2192Docker\u2192EKS\u2192Prometheus/Grafana)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "jest --coverage --runInBand"
+  },
+  "author": "Demo",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.2",
+    "prom-client": "^14.2.0"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "supertest": "^7.0.0"
+  }
+}
